@@ -160,7 +160,3 @@ docker run --rm -v $(pwd):/app vehicle-tracker   # if error related to xcb, then
 
 ---
 
-## 📞 Contact
-
-Made for Wobot Intelligence Assignment by Udit Bajpai.
-
